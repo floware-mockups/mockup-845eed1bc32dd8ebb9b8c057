@@ -1,0 +1,281 @@
+{
+  "title": "Gestione autorizzazioni per incarichi esterni",
+  "description": "Procedura guidata per registrare, valutare e monitorare le richieste di autorizzazione a incarichi extraistituzionali, con riferimenti normativi e dati di fantasia.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "richieste",
+      "title": "Richieste in valutazione",
+      "description": "Panoramica delle istanze e del loro avanzamento nella procedura autorizzativa.",
+      "metrics": [
+        {
+          "label": "Richieste totali",
+          "value": "8"
+        },
+        {
+          "label": "Da istruire",
+          "value": "3"
+        },
+        {
+          "label": "In valutazione",
+          "value": "2"
+        },
+        {
+          "label": "Autorizzate",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Richiedente",
+        "Incarico proposto",
+        "Ente conferente",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "AU-2025-014",
+          "Lumo Riva",
+          "Relazione tecnica",
+          "Fondazione Nubi",
+          "Da istruire"
+        ],
+        [
+          "AU-2025-015",
+          "Vela Orni",
+          "Docenza breve",
+          "Istituto Cobalto",
+          "In valutazione"
+        ],
+        [
+          "AU-2025-016",
+          "Nubi Seli",
+          "Commissione di studio",
+          "Consorzio Smeraldo",
+          "Autorizzata"
+        ],
+        [
+          "AU-2025-017",
+          "Timo Lari",
+          "Intervento a seminario",
+          "Centro Lume",
+          "Da integrare"
+        ],
+        [
+          "AU-2025-018",
+          "Mira Velo",
+          "Consulenza specialistica",
+          "Rete Aster",
+          "In valutazione"
+        ],
+        [
+          "AU-2025-019",
+          "Onda Feri",
+          "Attività editoriale",
+          "Edizioni Prisma",
+          "Autorizzata"
+        ],
+        [
+          "AU-2025-020",
+          "Rugi Vani",
+          "Docenza breve",
+          "Accademia Turchese",
+          "Da istruire"
+        ],
+        [
+          "AU-2025-021",
+          "Sera Nilo",
+          "Partecipazione a gruppo tecnico",
+          "Laboratorio Quarzo",
+          "Da istruire"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Richiedente",
+        "Incarico proposto",
+        "Ente conferente",
+        "Stato"
+      ]
+    },
+    {
+      "id": "dati-incarico",
+      "title": "Dati e compatibilità dell’incarico",
+      "description": "Dettaglio dell’attività proposta, utile per verificare durata, compenso e compatibilità con i doveri d’ufficio.",
+      "metrics": [
+        {
+          "label": "Incarichi con compenso",
+          "value": "6"
+        },
+        {
+          "label": "Senza compenso",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Incarico proposto",
+        "Periodo",
+        "Compenso previsto",
+        "Compatibilità"
+      ],
+      "rows": [
+        [
+          "AU-2025-014",
+          "Relazione tecnica",
+          "12/05/2025–20/05/2025",
+          "€ 480",
+          "Da verificare"
+        ],
+        [
+          "AU-2025-015",
+          "Docenza breve",
+          "15/05/2025–15/05/2025",
+          "€ 220",
+          "Verificata"
+        ],
+        [
+          "AU-2025-016",
+          "Commissione di studio",
+          "01/06/2025–30/06/2025",
+          "€ 0",
+          "Verificata"
+        ],
+        [
+          "AU-2025-017",
+          "Intervento a seminario",
+          "18/06/2025–18/06/2025",
+          "€ 160",
+          "Da integrare"
+        ],
+        [
+          "AU-2025-018",
+          "Consulenza specialistica",
+          "01/07/2025–15/07/2025",
+          "€ 750",
+          "Da verificare"
+        ],
+        [
+          "AU-2025-019",
+          "Attività editoriale",
+          "10/06/2025–30/06/2025",
+          "€ 300",
+          "Verificata"
+        ],
+        [
+          "AU-2025-020",
+          "Docenza breve",
+          "22/05/2025–22/05/2025",
+          "€ 190",
+          "Da verificare"
+        ],
+        [
+          "AU-2025-021",
+          "Partecipazione a gruppo tecnico",
+          "05/06/2025–25/06/2025",
+          "€ 0",
+          "Da verificare"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Incarico proposto",
+        "Periodo",
+        "Compenso previsto",
+        "Compatibilità"
+      ]
+    },
+    {
+      "id": "valutazione",
+      "title": "Istruttoria e decisione",
+      "description": "Esiti delle verifiche e delle decisioni assunte, con una traccia sintetica delle motivazioni.",
+      "metrics": [
+        {
+          "label": "Decisioni registrate",
+          "value": "4"
+        },
+        {
+          "label": "Esiti favorevoli",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Esito istruttoria",
+        "Motivazione sintetica",
+        "Data decisione",
+        "Riferimento"
+      ],
+      "rows": [
+        [
+          "AU-2025-015",
+          "Favorevole",
+          "Orario compatibile e attività circoscritta",
+          "08/05/2025",
+          "Art. 53 D.Lgs. 165/2001"
+        ],
+        [
+          "AU-2025-016",
+          "Favorevole",
+          "Attività gratuita e compatibile",
+          "09/05/2025",
+          "Art. 53 D.Lgs. 165/2001"
+        ],
+        [
+          "AU-2025-017",
+          "Sospesa",
+          "Manca la descrizione dell’impegno orario",
+          "—",
+          "Integrazione richiesta"
+        ],
+        [
+          "AU-2025-019",
+          "Favorevole",
+          "Nessuna interferenza rilevata",
+          "10/05/2025",
+          "Art. 53 D.Lgs. 165/2001"
+        ],
+        [
+          "AU-2025-014",
+          "In corso",
+          "Verifica dei possibili conflitti d’interesse",
+          "—",
+          "Istruttoria aperta"
+        ],
+        [
+          "AU-2025-018",
+          "In corso",
+          "Da acquisire il dettaglio delle attività",
+          "—",
+          "Istruttoria aperta"
+        ],
+        [
+          "AU-2025-020",
+          "In corso",
+          "Da verificare la compatibilità organizzativa",
+          "—",
+          "Istruttoria aperta"
+        ],
+        [
+          "AU-2025-021",
+          "In corso",
+          "Valutazione dell’impegno complessivo",
+          "—",
+          "Istruttoria aperta"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Esito istruttoria",
+        "Motivazione sintetica",
+        "Data decisione",
+        "Riferimento"
+      ]
+    }
+  ],
+  "layout": "pratica",
+  "theme": {
+    "palette": "blu-istituzionale",
+    "fonts": "istituzionale"
+  }
+}
